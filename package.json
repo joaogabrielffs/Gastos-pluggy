@@ -1,0 +1,9 @@
+{
+  "name": "gastos-pluggy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conector MCP (Claude) somente leitura para o Meu Pluggy / Open Finance, hospedado na Vercel.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
